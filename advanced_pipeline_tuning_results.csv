@@ -1,0 +1,4 @@
+Model,Best Parameters,CV Accuracy (%),Test Accuracy (%),Precision,Recall,F1-score
+Logistic Regression,"{'model__solver': 'liblinear', 'model__class_weight': None, 'model__C': 0.1}",98.02,98.25,0.986,0.986,0.986
+Decision Tree,"{'model__min_samples_split': 10, 'model__min_samples_leaf': 2, 'model__max_depth': 10, 'model__criterion': 'entropy', 'model__class_weight': 'balanced'}",94.29,92.98,0.957,0.931,0.944
+SVM,"{'model__kernel': 'linear', 'model__gamma': 'auto', 'model__class_weight': None, 'model__C': 0.1}",97.8,98.25,0.986,0.986,0.986
